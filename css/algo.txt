@@ -1,0 +1,111 @@
+Algorithmique:
+
+
+*Variable= espace mmoire srockant une valeur
+
+*Types courants:
+  -entier réel (numérique)
+  -chaîne
+  -booléen
+
+*Types avancés:
+  -les tableau
+  -les objets                                                                          nom_etudiants[ ]chaîne
+  nom d'une variable:                                                          nom_etudiants[O]{=== "Luc"
+
+AFFECTATION, LECTURE ET RENDU
+
+Affecter une valeur à une variable
+Lire des données au clavier
+Affiicher àl':écran
+Exemple: X{== nom=" Jean", lire(" Entrer une valeur")
+ecrire(x)
+TD femandez l'âge de 'l'utilisateur et affiche son âgre dans 10 ans
+
+
+age dans 10ans:
+
+Déclaration
+  age entier
+  age_future entier
+Debut
+  age{-----lire( "quel age as--tu?")                                               INPUT
+  age-future{---- age +10                                                            TRAITEMENT
+  ecrire (age_future)                                                                   OUTPUT
+Fin
+
+
+
+age dans 10ans:
+
+Déclaration
+  nom chaîne 
+  age entier
+  age_future entier
+  aposttopher son age entier
+Debut
+  nom{-------lire("c'est quoi ton nom?")
+  age{-----lire( "quel age as--tu?")                                               
+  age-future{---- age +10)                                                            
+  ecrire (age_future)                                                                    
+Fin
+
+
+structure alternative
+
+
+
+*si...Alors…[Sinon Si...]...FIN SI 
+*Comparateurs:=, !=, (<>), <, >, <=, >=
+*Exemple: tester si un age >= 18;
+  .Dans le cas écrire "Majeur",
+  .Dans le cas contraire écrire "mineur",
+ 
+Déclararion:
+
+age numérique
+
+DEBUT
+ age <---lire("Quel age avez vous?")
+ Si age >= 18
+  Alors
+     afficher ("Vous êtes Majeur")
+  Sinon 
+     afficher ("Vous êtes Mineur")
+  Fin si 
+  afficher("Programe terminé")
+FIN
+
+exercice
+
+Déclararion
+  age entier 
+DEBUT
+  age <---lire("Quel est votre age?")
+  Si age <14 Alors
+      afficher ("Vous êtes un enfant")
+  Sinon si age >=18 Alors
+      afficher ("Vous êtes Adulte")
+  Sinon 
+      afficher ("Vous êtes Ado")
+  Fin si 
+Fin si
+      afficher("Fin des trois")
+
+
+STRUCURE ITERATIVE
+
+
+* 2 grandes catégoties de boucle
+  .Boucle tant que: exeution répétee jusqu'a qu'une condition fausse (ou vrai)
+
+Ecercice 1 : Calculer la somme de 10 nombre
+
+Enocé
+ecrire un Algorithme qui :
+ .Demande à l'utilisateur de saisir 10 nombre entier
+ .Cacule la somme de ces nombres
+ .Afficher la somme 
+
+
+j'ai pas ecrie la structure tant que demander a chat gpt de me faire une lecon
