@@ -20,6 +20,14 @@
           <div class="timeline-year">2028</div>
           <div class="timeline-card">
             <h2>Stage BTS SIO option SLAM</h2>
+            <details class="timeline-details">
+              <summary>Plus d’informations</summary>
+              <div class="timeline-details-content">
+                <p><strong>Entreprise :</strong> À compléter.</p>
+                <p><strong>Lieu :</strong> À compléter.</p>
+                <p><strong>Missions :</strong> À compléter.</p>
+              </div>
+            </details>
           </div>
         </article>
 
@@ -27,6 +35,14 @@
           <div class="timeline-year">2027</div>
           <div class="timeline-card">
             <h2>Stage BTS SIO option SLAM</h2>
+            <details class="timeline-details">
+              <summary>Plus d’informations</summary>
+              <div class="timeline-details-content">
+                <p><strong>Entreprise :</strong> À compléter.</p>
+                <p><strong>Lieu :</strong> À compléter.</p>
+                <p><strong>Missions :</strong> À compléter.</p>
+              </div>
+            </details>
           </div>
         </article>
 
