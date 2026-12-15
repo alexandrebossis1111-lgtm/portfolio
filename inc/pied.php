@@ -1,0 +1,1 @@
+<footer id="pied">© <?= date("Y") ?> Alexandre Bossis – BTS SIO | <a href="Mentions-legales.php">Mentions légales</a></footer>
