@@ -19,13 +19,15 @@
         <section class="profils-grid content-grid">
             <article class="profil-section">
                 <span class="card-number">01</span>
-                <h3>L’IA au service de la cybersécurité</h3>
-                <p>L’intelligence artificielle analyse les logs, détecte les comportements suspects et automatise la réponse aux incidents pour protéger les systèmes.</p>
+                <h3>PANAME : auditer la confidentialité des IA</h3>
+                <p>Le 8 décembre 2026, la CNIL, l’ANSSI et l’Inria ont publié PANAME, une bibliothèque open source permettant d’évaluer les risques d’inférence, de reconstruction et d’extraction de données dans les modèles d’IA. Cet outil aide les entreprises à sécuriser davantage leurs modèles.</p>
+                <p><strong>Source :</strong> <a href="https://www.cnil.fr/fr/paname" target="_blank" rel="noopener noreferrer">CNIL – 8 décembre 2026</a></p>
             </article>
             <article class="profil-section">
                 <span class="card-number">02</span>
-                <h3>Les risques liés à l’IA</h3>
-                <p>L’IA facilite le phishing, les cyberattaques automatisées et les faux contenus. Ses résultats doivent être contrôlés pour éviter les erreurs et les usages malveillants.</p>
+                <h3>Les cyberattaques boostées à l’IA</h3>
+                <p>En 2026, plusieurs campagnes automatisées ont utilisé l’intelligence artificielle pour accélérer le phishing, explorer les failles et mener des attaques à grande échelle. Les pirates peuvent ainsi traiter davantage de cibles en moins de temps, rendant la surveillance humaine et les protections automatisées indispensables.</p>
+                <p><strong>Source :</strong> <a href="https://www.fbi.gov/investigate/cyber" target="_blank" rel="noopener noreferrer">FBI – Intelligence et cybercriminalité</a></p>
             </article>
         </section>
     </main>
