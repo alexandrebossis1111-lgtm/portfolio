@@ -17,7 +17,7 @@
 
         <section class="profils-grid legal-grid">
             <article class="profil-section"><h2>Éditeur</h2><p>Alexandre Bossis – portfolio étudiant.</p></article>
-            <article class="profil-section"><h2>Hébergement</h2><p>Ce portfolio est hébergé par GitHub Pages via GitHub, Inc.</p></article>
+            <article class="profil-section"><h2>Hébergement</h2><p>Ce portfolio est hébergé sur le service mon-scolaire.fr, à l’adresse : <a href="https://mon-scolaire.fr/Alexandre.Bossis/portfolio/" target="_blank" rel="noopener noreferrer">mon-scolaire.fr/Alexandre.Bossis/portfolio/</a>.</p></article>
             <article class="profil-section"><h2>Droits d’auteur</h2><p>Les travaux et illustrations de tiers restent soumis aux droits de leurs auteurs.</p><p><a href="https://www.cnil.fr/fr/rgpd-en-pratique-communiquer-en-ligne" target="_blank" rel="noopener noreferrer">Informations CNIL</a></p></article>
         </section>
     </main>
