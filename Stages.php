@@ -16,6 +16,16 @@
       </header>
 
       <section class="timeline" aria-label="Liste des expériences">
+        <article class="timeline-item timeline-future">
+          <div class="timeline-year">2028</div>
+          <div class="timeline-card"></div>
+        </article>
+
+        <article class="timeline-item timeline-future">
+          <div class="timeline-year">2027</div>
+          <div class="timeline-card"></div>
+        </article>
+
         <article class="timeline-item">
           <div class="timeline-year">2026</div>
           <div class="timeline-card timeline-card-with-image">
