@@ -37,7 +37,7 @@
               <span class="experience-status">Emploi saisonnier</span>
               <h2>Travail d’été</h2>
               <p>VVF Collonges-la-Rouge.</p>
-              <details class="timeline-details">
+              <details class="timeline-details" open>
                 <summary>Plus d’informations</summary>
                 <div class="timeline-details-content">
                   <p><strong>Lieu :</strong> VVF Collonges-la-Rouge.</p>
@@ -56,7 +56,7 @@
               <span class="experience-status">Stage – 2 semaines</span>
               <h2>Marketing chez Rugby Approved</h2>
               <p>Stage de marketing à Brive-la-Gaillarde (19100).</p>
-              <details class="timeline-details">
+              <details class="timeline-details" open>
                 <summary>Plus d’informations</summary>
                 <div class="timeline-details-content">
                   <p><strong>Durée :</strong> 2 semaines.</p>
@@ -76,7 +76,7 @@
               <span class="experience-status">Stage</span>
               <h2>Chèvrerie à Branceilles</h2>
               <p>Fabrication de fromage, soin des chèvres et traite.</p>
-              <details class="timeline-details">
+              <details class="timeline-details" open>
                 <summary>Plus d’informations</summary>
                 <div class="timeline-details-content">
                   <p><strong>Missions :</strong> Fabrication de fromage, soins aux chèvres et traite.</p>
