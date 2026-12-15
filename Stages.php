@@ -18,12 +18,16 @@
       <section class="timeline" aria-label="Liste des expériences">
         <article class="timeline-item timeline-future">
           <div class="timeline-year">2028</div>
-          <div class="timeline-card"></div>
+          <div class="timeline-card">
+            <h2>Stage BTS SIO option SLAM</h2>
+          </div>
         </article>
 
         <article class="timeline-item timeline-future">
           <div class="timeline-year">2027</div>
-          <div class="timeline-card"></div>
+          <div class="timeline-card">
+            <h2>Stage BTS SIO option SLAM</h2>
+          </div>
         </article>
 
         <article class="timeline-item">
