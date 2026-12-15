@@ -679,6 +679,63 @@ nav {
   box-sizing: border-box;
 }
 
+.timeline-card-content {
+  min-width: 0;
+  flex: 1;
+}
+
+.timeline-details {
+  margin-top: 10px;
+}
+
+.timeline-details summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 8px 14px;
+  border: 1px solid #1791c3;
+  border-radius: 6px;
+  background: #1791c3;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: bold;
+  list-style: none;
+}
+
+.timeline-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.timeline-details summary::after {
+  content: "+";
+  margin-left: 10px;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.timeline-details[open] summary::after {
+  content: "−";
+}
+
+.timeline-details[open] summary {
+  background: #123c63;
+  border-color: #123c63;
+}
+
+.timeline-details-content {
+  margin-top: 12px;
+  padding: 14px 16px;
+  border-left: 4px solid #1791c3;
+  border-radius: 4px;
+  background: #edf6fa;
+}
+
+.timeline-details-content p {
+  margin: 5px 0;
+  color: #123c63;
+  font-weight: normal;
+}
+
 .timeline-future .timeline-card {
   border-top-color: #1791c3;
   background: #ffffff;
