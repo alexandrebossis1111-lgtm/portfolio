@@ -1,77 +1,3 @@
-<?php
-$flux = [
-    "IA & cybersécurité" => "https://news.google.com/rss/search?q=intelligence+artificielle+cybersecurite&hl=fr&gl=FR&ceid=FR:fr"
-];
-
-$articles = [];
-$context = stream_context_create([
-    "http" => [
-        "timeout" => 8,
-        "header" => "User-Agent: Portfolio-Alexandre-Bossis\r\n"
-    ]
-]);
-
-$motIntelligenceArtificielle = "/intelligence artificielle|\bia\b|copilot|chatgpt|openai|machine learning|deep learning|gpt|llm|générative|generative/i";
-$motCybersecurite = "/cyber|sécurité|securite|vulnerabilit|attaque|ransomware|phishing|faille|pirat|malware|anssi|chiffrement|defense|défense/i";
-
-$articlesVus = [];
-
-foreach ($flux as $categorie => $url) {
-    $contenu = @file_get_contents($url, false, $context);
-
-    if ($contenu === false) {
-        continue;
-    }
-
-    $xml = @simplexml_load_string($contenu);
-
-    if ($xml === false) {
-        continue;
-    }
-
-    foreach ($xml->channel->item as $item) {
-        $date = strtotime(trim((string) $item->pubDate));
-        $titre = trim((string) $item->title);
-        $lien = trim((string) $item->link);
-
-        $description = trim(strip_tags((string) $item->description));
-        $textePertinent = $titre . " " . $description;
-
-        if ($titre === "" || $lien === "") {
-            continue;
-        }
-
-        $contientIA = preg_match($motIntelligenceArtificielle, $textePertinent) === 1;
-        $contientCyber = preg_match($motCybersecurite, $textePertinent) === 1;
-
-        if (!$contientIA || !$contientCyber) {
-            continue;
-        }
-
-        $titreNormalise = function_exists("mb_strtolower")
-            ? mb_strtolower(preg_replace("/\s+/", " ", $titre), "UTF-8")
-            : strtolower(preg_replace("/\s+/", " ", $titre));
-
-        if (isset($articlesVus[$titreNormalise])) {
-            continue;
-        }
-
-        $articles[] = [
-            "titre" => $titre,
-            "lien" => $lien,
-            "date" => $date === false ? 0 : $date,
-            "categorie" => $categorie
-        ];
-        $articlesVus[$titreNormalise] = true;
-    }
-}
-
-usort($articles, function ($a, $b) {
-    return $b["date"] <=> $a["date"];
-});
-
-$articles = array_slice($articles, 0, 12);
-?>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -90,31 +16,28 @@ $articles = array_slice($articles, 0, 12);
             <p>Les dernières actualités sur les attaques, la défense, les vulnérabilités et les nouvelles pratiques liées à l’intelligence artificielle.</p>
         </header>
 
-        <div class="veille-toolbar">
-            <span>Flux RSS actualisé automatiquement</span>
-            <strong><?= count($articles) ?> actualités</strong>
-        </div>
-
-        <div class="veille">
-            <?php if (empty($articles)) { ?>
-                <p>Actualités temporairement indisponibles.</p>
-            <?php } ?>
-
-            <?php foreach ($articles as $article) { ?>
-                <article class="actualite">
-                    <span class="categorie"><?= htmlspecialchars($article["categorie"], ENT_QUOTES, "UTF-8") ?></span>
-                    <h2><?= htmlspecialchars($article["titre"], ENT_QUOTES, "UTF-8") ?></h2>
-
-                    <?php if ($article["date"] > 0) { ?>
-                        <p>Date : <?= date("d/m/Y", $article["date"]) ?></p>
-                    <?php } ?>
-
-                    <?php if (preg_match('~^https?://~i', $article["lien"])) { ?>
-                        <a href="<?= htmlspecialchars($article["lien"], ENT_QUOTES, "UTF-8") ?>" target="_blank" rel="noopener noreferrer">Lire l'article</a>
-                    <?php } ?>
-                </article>
-            <?php } ?>
-        </div>
+        <section class="profils-grid content-grid">
+            <article class="profil-section">
+                <span class="card-number">01</span>
+                <h3>Détection des cyberattaques</h3>
+                <p>L’intelligence artificielle analyse les logs, les comportements anormaux et les activités réseau pour détecter plus rapidement les attaques.</p>
+            </article>
+            <article class="profil-section">
+                <span class="card-number">02</span>
+                <h3>Attaques par intelligence artificielle</h3>
+                <p>Les attaques utilisent l’IA pour générer des campagnes de phishing plus réalistes, automatiser des scans de vulnérabilités et améliorer leurs techniques.</p>
+            </article>
+            <article class="profil-section">
+                <span class="card-number">03</span>
+                <h3>Protection des systèmes</h3>
+                <p>Les outils de cybersécurité utilisent l’apprentissage automatique pour identifier les menaces, limiter les intrusions et accélérer la réponse aux incidents.</p>
+            </article>
+            <article class="profil-section">
+                <span class="card-number">04</span>
+                <h3>Limites et risques</h3>
+                <p>Les décisions automatiques doivent être vérifiées : les biais, les faux positifs et les données manipulées peuvent réduire la fiabilité des systèmes.</p>
+            </article>
+        </section>
     </main>
 
     <?php include __DIR__ . "/inc/pied.php"; ?>
