@@ -16,26 +16,6 @@
       </header>
 
       <section class="timeline" aria-label="Liste des expériences">
-        <article class="timeline-item timeline-future">
-          <div class="timeline-year">2028</div>
-          <div class="timeline-card">
-            <span class="experience-status">Deuxième année BTS SIO</span>
-            <h2>Stage BTS SIO</h2>
-            <p>Stage à venir. Entreprise et mission à compléter.</p>
-            <a class="timeline-button" href="Stage2.php">Consulter le journal</a>
-          </div>
-        </article>
-
-        <article class="timeline-item timeline-future">
-          <div class="timeline-year">2027</div>
-          <div class="timeline-card">
-            <span class="experience-status">Première année BTS SIO</span>
-            <h2>Stage BTS SIO</h2>
-            <p>Stage à venir. Entreprise et mission à compléter.</p>
-            <a class="timeline-button" href="Stage1.php">Consulter le journal</a>
-          </div>
-        </article>
-
         <article class="timeline-item">
           <div class="timeline-year">2026</div>
           <div class="timeline-card timeline-card-with-image">
