@@ -19,23 +19,13 @@
         <section class="profils-grid content-grid">
             <article class="profil-section">
                 <span class="card-number">01</span>
-                <h3>Détection des cyberattaques</h3>
-                <p>L’intelligence artificielle analyse les logs, les comportements anormaux et les activités réseau pour détecter plus rapidement les attaques.</p>
+                <h3>L’IA au service de la cybersécurité</h3>
+                <p>L’intelligence artificielle analyse les logs, détecte les comportements suspects et automatise la réponse aux incidents pour protéger les systèmes.</p>
             </article>
             <article class="profil-section">
                 <span class="card-number">02</span>
-                <h3>Attaques par intelligence artificielle</h3>
-                <p>Les attaques utilisent l’IA pour générer des campagnes de phishing plus réalistes, automatiser des scans de vulnérabilités et améliorer leurs techniques.</p>
-            </article>
-            <article class="profil-section">
-                <span class="card-number">03</span>
-                <h3>Protection des systèmes</h3>
-                <p>Les outils de cybersécurité utilisent l’apprentissage automatique pour identifier les menaces, limiter les intrusions et accélérer la réponse aux incidents.</p>
-            </article>
-            <article class="profil-section">
-                <span class="card-number">04</span>
-                <h3>Limites et risques</h3>
-                <p>Les décisions automatiques doivent être vérifiées : les biais, les faux positifs et les données manipulées peuvent réduire la fiabilité des systèmes.</p>
+                <h3>Les risques liés à l’IA</h3>
+                <p>L’IA facilite le phishing, les cyberattaques automatisées et les faux contenus. Ses résultats doivent être contrôlés pour éviter les erreurs et les usages malveillants.</p>
             </article>
         </section>
     </main>
