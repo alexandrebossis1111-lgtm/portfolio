@@ -2,6 +2,8 @@
 require __DIR__ . "/inc/infos.php";
 
 $statut = "";
+$echecEnvoi = false;
+$mailtoFallback = "";
 
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $nom = trim($_POST["nom"] ?? "");
@@ -23,7 +25,11 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         if (@mail($email, $objetSecurise, $corps, $entetes)) {
             $statut = "Votre message a bien été envoyé.";
         } else {
-            $statut = "L’envoi automatique n’est pas encore disponible sur ce serveur XAMPP.";
+            $echecEnvoi = true;
+            $statut = "L’envoi automatique n’est pas disponible sur ce serveur.";
+            $mailtoFallback = "mailto:" . $email
+                . "?subject=" . rawurlencode("[Portfolio] " . $objet)
+                . "&body=" . rawurlencode("Nom : " . $nom . "\nE-mail : " . $expediteur . "\n\nMessage :\n" . $message);
         }
     }
 }
@@ -72,6 +78,9 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             <form class="contact-form profil-section" id="contact" method="post" action="Contacte.php">
                 <?php if ($statut !== "") { ?>
                     <p class="contact-status" role="status"><?= htmlspecialchars($statut, ENT_QUOTES, "UTF-8") ?></p>
+                    <?php if ($echecEnvoi) { ?>
+                        <p><a class="contact-mail-fallback" href="<?= htmlspecialchars($mailtoFallback, ENT_QUOTES, "UTF-8") ?>">Ouvrir ma messagerie</a></p>
+                    <?php } ?>
                 <?php } ?>
 
                 <label>Nom

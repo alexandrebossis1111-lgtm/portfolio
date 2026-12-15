@@ -964,6 +964,21 @@ nav {
   font-weight: bold;
 }
 
+.contact-mail-fallback {
+  display: inline-block;
+  margin: 4px 0 18px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: #1791c3;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.contact-mail-fallback:hover {
+  background: #123c63;
+}
+
 @media (max-width: 700px) {
   .contact-layout {
     grid-template-columns: 1fr;
