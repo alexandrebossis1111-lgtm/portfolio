@@ -6,10 +6,10 @@ $echecEnvoi = false;
 $mailtoFallback = "";
 
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
-    $nom = trim($_POST["nom"] ?? "");
-    $expediteur = trim($_POST["email"] ?? "");
-    $objet = trim($_POST["objet"] ?? "");
-    $message = trim($_POST["message"] ?? "");
+    $nom = isset($_POST["nom"]) ? trim($_POST["nom"]) : "";
+    $expediteur = isset($_POST["email"]) ? trim($_POST["email"]) : "";
+    $objet = isset($_POST["objet"]) ? trim($_POST["objet"]) : "";
+    $message = isset($_POST["message"]) ? trim($_POST["message"]) : "";
 
     if ($nom === "" || $objet === "" || $message === "" || !filter_var($expediteur, FILTER_VALIDATE_EMAIL)) {
         $statut = "Veuillez compléter tous les champs avec une adresse e-mail valide.";
@@ -84,16 +84,16 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 <?php } ?>
 
                 <label>Nom
-                    <input name="nom" required value="<?= htmlspecialchars($_POST["nom"] ?? "", ENT_QUOTES, "UTF-8") ?>">
+                    <input name="nom" required value="<?= htmlspecialchars(isset($_POST["nom"]) ? $_POST["nom"] : "", ENT_QUOTES, "UTF-8") ?>">
                 </label>
                 <label>Adresse e-mail
-                    <input type="email" name="email" required value="<?= htmlspecialchars($_POST["email"] ?? "", ENT_QUOTES, "UTF-8") ?>">
+                    <input type="email" name="email" required value="<?= htmlspecialchars(isset($_POST["email"]) ? $_POST["email"] : "", ENT_QUOTES, "UTF-8") ?>">
                 </label>
                 <label>Objet
-                    <input name="objet" required value="<?= htmlspecialchars($_POST["objet"] ?? "", ENT_QUOTES, "UTF-8") ?>">
+                    <input name="objet" required value="<?= htmlspecialchars(isset($_POST["objet"]) ? $_POST["objet"] : "", ENT_QUOTES, "UTF-8") ?>">
                 </label>
                 <label>Message
-                    <textarea name="message" required><?= htmlspecialchars($_POST["message"] ?? "", ENT_QUOTES, "UTF-8") ?></textarea>
+                    <textarea name="message" required><?= htmlspecialchars(isset($_POST["message"]) ? $_POST["message"] : "", ENT_QUOTES, "UTF-8") ?></textarea>
                 </label>
                 <button type="submit">Envoyer le message</button>
             </form>
